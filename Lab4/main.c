@@ -37,6 +37,7 @@ int main()
         {6,6,7,8,9,10,11,12},
         {7,8,9,10,11,12,13,14}
     };
+
     double X;
     int found = 0;
 
@@ -65,6 +66,7 @@ int main()
                 i,
                 col
             );
+
             found = 1;
             break;
         }
